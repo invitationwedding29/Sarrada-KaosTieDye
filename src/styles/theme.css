@@ -1,0 +1,15 @@
+/* Mendefinisikan variabel CSS global untuk identitas visual minimalis SARRADA */
+:root {
+  /* Warna latar utama putih bersih */
+  --sarrada-white: #FFFFFF;
+  /* Warna hitam utama untuk teks, tombol solid, dan footer */
+  --sarrada-black: #111111;
+  /* Warna abu sangat muda untuk kartu produk dan latar preview */
+  --sarrada-gray: #F5F5F5;
+  /* Warna abu netral untuk teks keterangan */
+  --sarrada-muted: #757575;
+  /* Warna garis batas tipis */
+  --sarrada-border: #E5E5E5;
+  /* Warna merah hanya untuk peringatan validasi dan status PO tutup */
+  --sarrada-danger: #DC2626;
+}

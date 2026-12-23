@@ -1,0 +1,44 @@
+[
+  {
+    "id": "motif-1",
+    "nama": "Motif 1",
+    "nama_tampil": "Merah Biru",
+    "deskripsi": "Motif tie-dye perpaduan Merah dan Biru yang berani, ikonik, dan ekspresif.",
+    "warna": ["Merah Bubble", "Biru Persada"],
+    "status": "available",
+    "stok_tersisa": null,
+    "foto_flat": "/images/products/motif_1_merah_biru_produk_tampak_depan.jpg",
+    "foto_belakang": "/images/products/motif_1_merah_biru_produk_tampak_belakang.jpg",
+    "foto_model": "/images/products/motif_1_merah_biru_model_depan.jpg",
+    "foto_model_belakang": "/images/products/motif_1_merah_biru_model_belakang.jpg",
+    "foto_detail": "/images/products/motif_1_merah_biru_detail_bahan.jpg"
+  },
+  {
+    "id": "motif-2",
+    "nama": "Motif 2",
+    "nama_tampil": "Maroon Putih",
+    "deskripsi": "Motif tie-dye perpaduan Maroon dan Putih yang elegan, bersih, dan mudah dipadukan.",
+    "warna": ["Merah Bubble", "Putih"],
+    "status": "available",
+    "stok_tersisa": null,
+    "foto_flat": "/images/products/motif_2_maroon_putih_produk_tampak_depan.jpg",
+    "foto_belakang": "/images/products/motif_2_maroon_putih_produk_tampak_belakang.jpg",
+    "foto_model": "/images/products/motif_2_maroon_putih_model_depan.jpg",
+    "foto_model_belakang": "/images/products/motif_2_maroon_putih_model_belakang.jpg",
+    "foto_detail": "/images/products/motif_2_maroon_putih_detail_bahan.jpg"
+  },
+  {
+    "id": "motif-3",
+    "nama": "Motif 3",
+    "nama_tampil": "Kuning Hijau",
+    "deskripsi": "Motif tie-dye perpaduan Kuning Persada dan Hijau Persada yang segar dan ceria.",
+    "warna": ["Kuning Persada", "Hijau Persada"],
+    "status": "available",
+    "stok_tersisa": null,
+    "foto_flat": "/images/products/motif_3_kuning_hijau_produk_tampak_depan.jpg",
+    "foto_belakang": "/images/products/motif_3_kuning_hijau_produk_tampak_belakang.jpg",
+    "foto_model": "/images/products/motif_3_kuning_hijau_model_depan.jpg",
+    "foto_model_belakang": "/images/products/motif_3_kuning_hijau_model_belakang.jpg",
+    "foto_detail": "/images/products/motif_3_kuning_hijau_detail_bahan.jpg"
+  }
+]
