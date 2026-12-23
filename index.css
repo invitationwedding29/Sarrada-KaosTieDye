@@ -1,0 +1,85 @@
+/* Mengimpor variabel warna tema SARRADA sebelum directive Tailwind */
+@import './theme.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 76px;
+    font-family: 'Figtree', system-ui, -apple-system, sans-serif;
+    color: #141414;
+    background-color: #ffffff;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: 'Bricolage Grotesque', 'Figtree', system-ui, sans-serif;
+    letter-spacing: -0.03em;
+  }
+
+  :focus-visible {
+    outline: 2px solid #141414;
+    outline-offset: 3px;
+  }
+}
+
+/* Aura warna tie-dye lembut berputar di belakang preview hero */
+.sarrada-stage::before {
+  content: '';
+  position: absolute;
+  inset: -40%;
+  background: conic-gradient(
+    from 0deg,
+    #6bbf2a,
+    #f9c80e,
+    #f97316,
+    #e8362b,
+    #8b5cf6,
+    #0b6fb8,
+    #14b8a6,
+    #6bbf2a
+  );
+  filter: blur(60px);
+  opacity: 0.55;
+  animation: sarradaSpin 28s linear infinite;
+}
+
+@keyframes sarradaSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes sarradaSheetUp {
+  from {
+    transform: translateY(24px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.animate-sheet-up {
+  animation: sarradaSheetUp 0.25s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

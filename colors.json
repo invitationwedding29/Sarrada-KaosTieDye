@@ -1,0 +1,12 @@
+[
+  { "id": "hijau-persada", "nama": "Hijau Persada", "hex": "#6BBF2A" },
+  { "id": "kuning-persada", "nama": "Kuning Persada", "hex": "#F9C80E" },
+  { "id": "biru-persada", "nama": "Biru Persada", "hex": "#0B6FB8" },
+  { "id": "merah-bubble", "nama": "Merah Bubble", "hex": "#E8362B" },
+  { "id": "hitam", "nama": "Hitam", "hex": "#111111" },
+  { "id": "putih", "nama": "Putih", "hex": "#FFFFFF" },
+  { "id": "ungu-lavender", "nama": "Ungu Lavender", "hex": "#8B5CF6" },
+  { "id": "oranye-senja", "nama": "Oranye Senja", "hex": "#F97316" },
+  { "id": "tosca-tropis", "nama": "Tosca Tropis", "hex": "#14B8A6" },
+  { "id": "pink-pastel", "nama": "Pink Pastel", "hex": "#EC4899" }
+]
